@@ -1,4 +1,3 @@
-##  Getting Started 👨‍💻
 ### Setup the repository to your local environment.
 
 1. `fork` the repository  - Creates a replica of repository to your local environment.
